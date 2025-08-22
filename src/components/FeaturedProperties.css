@@ -26,6 +26,7 @@
 .pro-service-left {
     display: flex;
     gap: 40px;
+
 }
 
 .pro-service-right {
@@ -39,12 +40,13 @@
     border-radius: 20px;
     overflow: hidden;
     aspect-ratio: 16 / 10;
+    max-height: 280px;
 
 }
 
 .pro-service-image-wrapper img {
 
-    width: 130%;
+    width: 100%;
     max-width: none;
     height: 100%;
     object-fit: cover;
@@ -116,17 +118,20 @@
 @media (max-width: 768px) {
     .pro-services-section {
         background-color: #ffffff;
-        padding: 30px 20px;
+        padding: 15px 10px;
+    }
+
+    .section-title {
+        color: 2.5rem;
     }
 
     .pro-service-row {
         flex-direction: column;
         background-color: #f8f9fa;
         border-radius: 16px;
-        padding: 24px;
+        padding: 15px;
         margin-bottom: 30px;
         border: none;
-        /* Bỏ border mặc định */
         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
         position: relative;
         /* Giữ relative để định vị đường kẻ */
@@ -143,20 +148,18 @@
         top: auto;
         /* Reset top */
         bottom: 0;
-        /* Đặt đường kẻ ở dưới cùng của card */
         left: 0;
         height: 2px;
-        /* Cho đường kẻ dày hơn một chút */
         background-color: #fddc00;
-        /* Đổi màu cho nổi bật */
     }
 
     .pro-service-left {
         flex-direction: row;
-        /* Giữ lại layout số bên trái, chữ bên phải */
-        gap: 20px;
+        gap: 12px;
         align-items: flex-start;
         order: 1;
+        padding-left: 0;
+
     }
 
     .pro-service-right {
@@ -164,16 +167,19 @@
     }
 
     .pro-service-title-group h3 {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
         margin-bottom: 15px;
+        white-space: nowrap;
+
     }
 
     .pro-service-title-group ul {
-        margin-bottom: 25px;
+        margin-bottom: 10px;
     }
 
     .pro-service-title-group ul li {
-        font-size: 1rem;
+        font-size: 13px;
+        color: #4b4a4a
     }
 
     .pro-service-image-wrapper {

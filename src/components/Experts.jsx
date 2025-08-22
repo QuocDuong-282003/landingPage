@@ -88,18 +88,18 @@ import "swiper/css/autoplay";
 import { Navigation, Autoplay } from "swiper/modules";
 import './Expert.css';
 
-import troyImage from '../assets/images/mr.-troy-griffiths(1).jpg';
+import troyImage from '../assets/images/mr.-troy-griffiths.jpg';
 import giangImage from '../assets/images/Giang-Huynh-3.jpg';
 import aiImage from '../assets/images/Profile-Chi-Ai.jpg';
 import hangImage from '../assets/images/Hang-Do.png';
 
 const staticExpertsData = [
-    { name: 'Troy Griffiths', image: troyImage },
-    { name: 'Giang Huynh', image: giangImage },
-    { name: 'Ai Tran Minh', image: aiImage },
-    { name: 'Hang Do', image: hangImage },
-    { name: 'Troy Griffiths', image: troyImage },
-    { name: 'Giang Huynh', image: giangImage },
+    { name: 'Troy Griffiths', image: troyImage, },
+    { name: 'Giang Huynh', image: giangImage, customClass: 'align-slightly-huynh' },
+    { name: 'Ai Tran Minh', image: aiImage, customClass: 'align-slightly-left' },
+    { name: 'Hang Do', image: hangImage, customClass: 'align-slightly-hang' },
+    { name: 'Troy Griffiths', image: troyImage, },
+    { name: 'Giang Huynh', image: giangImage, },
 ];
 
 const Experts = () => {
@@ -121,7 +121,7 @@ const Experts = () => {
                         }}
                         autoplay={{
                             delay: 2500,
-                            disableOnInteraction: false,
+                            disableOnInteraction: true,
                         }}
                         spaceBetween={30}
                         slidesPerView={1}
@@ -137,7 +137,13 @@ const Experts = () => {
                             <SwiperSlide key={index}>
                                 <div className="expert-card">
                                     <div className="expert-image-wrapper">
-                                        <img src={expert.image} alt={expert.name} className="expert-image" />
+                                        {/* <img src={expert.image} alt={expert.name} className="expert-image" /> */}
+                                        <div
+                                            className={`expert-image ${expert.customClass || ''}`}
+                                            style={{ backgroundImage: `url(${expert.image})` }}
+                                            role="img"
+                                            aria-label={expert.name}
+                                        ></div>
                                     </div>
                                     <div className="expert-info">
                                         <p className="expert-title">{translatedExperts[index].title}</p>

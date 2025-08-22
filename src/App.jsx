@@ -1,5 +1,6 @@
 import React from 'react';
 import './App.css';
+import { useTranslation } from 'react-i18next';
 
 // Import tất cả các component
 import Header from './components/Header';

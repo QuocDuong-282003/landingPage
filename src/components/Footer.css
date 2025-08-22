@@ -1,10 +1,12 @@
+/* Footer.css - Hoàn chỉnh với Masonry Layout trên Mobile */
+
+/* === DESKTOP & GENERAL STYLES (Không thay đổi) === */
 .footer {
     background-color: #252839;
     color: #a9a9b3;
     padding: 40px 0 10px;
     font-family: 'Lato', sans-serif;
     font-size: 14px;
-
 }
 
 .footer a {
@@ -17,7 +19,6 @@
     color: #ffffff;
 }
 
-/* --- Top Section: Subscribe Form --- */
 .footer-top {
     display: flex;
     justify-content: space-between;
@@ -42,8 +43,7 @@
     max-width: 600px;
 }
 
-.subscribe-form input,
-.subscribe-form button {
+.subscribe-form input, .subscribe-form button {
     border: none;
     padding: 15px 20px;
     border-radius: 4px;
@@ -73,7 +73,6 @@
     background-color: #ffffff;
 }
 
-/* --- Middle Section: Links Grid --- */
 .footer-links {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -115,7 +114,6 @@
     margin-top: 30px;
 }
 
-/* --- Bottom Section: Copyright & Socials --- */
 .footer-bottom {
     display: flex;
     justify-content: space-between;
@@ -130,7 +128,8 @@
     gap: 20px;
 }
 
-/* --- Responsive Design --- */
+
+/* === TABLET RESPONSIVE (Không thay đổi) === */
 @media (max-width: 992px) {
     .footer-links {
         grid-template-columns: repeat(3, 1fr);
@@ -147,11 +146,34 @@
     }
 }
 
+
 @media (max-width: 768px) {
     .footer-links {
-        grid-template-columns: repeat(2, 1fr);
+        display: block;
+
+        column-count: 2;
+        /* Luôn chia thành 2 cột */
+        column-gap: 20px;
+        /* Khoảng cách giữa 2 cột */
     }
 
+    .footer-column {
+
+        break-inside: avoid;
+        margin-bottom: 30px;
+    }
+
+    .footer-sub-columns-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-secondary-section {
+        margin-top: 20px;
+    }
+
+    /* Responsive cho bottom */
     .footer-bottom {
         flex-direction: column;
         gap: 20px;

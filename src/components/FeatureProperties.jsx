@@ -282,7 +282,7 @@ const FeatureProperties = () => {
                         const line = row.querySelector('.line-anim');
                         const textElements = row.querySelectorAll('.pro-service-number, .pro-service-title-group h3, .pro-service-title-group li');
                         gsap.set(line, { scaleX: 0 });
-                        gsap.set(textElements, { opacity: 0, y: 30 });
+                        gsap.set(textElements, { opacity: 0, y: 20 });
                         ScrollTrigger.create({
                             trigger: row,
                             start: 'top 50%',
@@ -294,7 +294,7 @@ const FeatureProperties = () => {
                             once: true,
                         });
                         const image = row.querySelector('.pro-service-right img');
-                        gsap.set(image, { xPercent: 30 });
+                        gsap.set(image, { xPercent: 20 });
                         gsap.to(image, {
                             xPercent: -20,
                             ease: 'none',

@@ -39,13 +39,30 @@
     overflow: hidden;
 }
 
+.expert-image.align-slightly-left {
+    background-position: 95%;
+}
+
+.expert-image.align-slightly-huynh {
+    background-position: 65%;
+}
+
+.expert-image.align-slightly-hang {
+    background-position: 95%;
+}
+
 .expert-image {
     width: 100%;
     height: 100%;
     object-fit: cover;
     /* Đảm bảo ảnh lấp đầy khung mà không bị méo */
     transition: transform 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50% 20%;
 }
+
+
 
 .expert-card:hover .expert-image {
     transform: scale(1.05);
@@ -79,6 +96,8 @@
     color: #222;
     margin: 0;
     padding-top: 10px;
+    margin-top: auto;
+
     /* Thêm một chút khoảng cách với chức danh */
 }
 
