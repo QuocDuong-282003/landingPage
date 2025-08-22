@@ -1,0 +1,137 @@
+.experts-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+    /* Hoặc màu nền bạn muốn */
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.experts-slider-container {
+    position: relative;
+    padding: 0 50px;
+    /* Tạo không gian cho các nút điều hướng */
+}
+
+/* === PHẦN SỬA LỖI QUAN TRỌNG BẮT ĐẦU TỪ ĐÂY === */
+
+.expert-card {
+    display: flex;
+    flex-direction: column;
+    /* Sắp xếp các phần tử bên trong (ảnh, thông tin) theo chiều dọc */
+    height: 100%;
+    /* QUAN TRỌNG: Đảm bảo card chiếm toàn bộ chiều cao của SwiperSlide */
+    text-align: left;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.expert-image-wrapper {
+    width: 100%;
+    /* Set một tỷ lệ khung hình cố định cho ảnh để tất cả đều như nhau */
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.expert-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Đảm bảo ảnh lấp đầy khung mà không bị méo */
+    transition: transform 0.3s ease;
+}
+
+.expert-card:hover .expert-image {
+    transform: scale(1.05);
+    /* Hiệu ứng zoom nhẹ khi hover */
+}
+
+.expert-info {
+    padding: 20px;
+    /* QUAN TRỌNG: Các thuộc tính flexbox để căn chỉnh nội dung */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Đẩy chức danh lên trên và tên xuống dưới */
+    flex-grow: 1;
+    /* QUAN TRỌNG: Làm cho khối này giãn ra để lấp đầy không gian trống, đẩy tên xuống đáy card */
+}
+
+.expert-title {
+    font-size: 0.8rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+    /* Đặt chiều cao tối thiểu để chứa được 2 dòng, tránh nhảy layout */
+    min-height: 2.4em;
+}
+
+.expert-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #222;
+    margin: 0;
+    padding-top: 10px;
+    /* Thêm một chút khoảng cách với chức danh */
+}
+
+
+/* === TÙY CHỈNH NÚT SWIPER === */
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    background-color: #fdd835;
+    /* Màu vàng như trong ảnh */
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: background-color 0.3s ease;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+    background-color: #fbc02d;
+}
+
+.swiper-button-prev-custom {
+    left: 0;
+}
+
+.swiper-button-next-custom {
+    right: 0;
+}
+
+/* Icon mũi tên (sử dụng pseudo-element) */
+.swiper-button-prev-custom::after,
+.swiper-button-next-custom::after {
+    content: '';
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid #333;
+    border-right: 2px solid #333;
+}
+
+.swiper-button-prev-custom::after {
+    transform: rotate(-135deg);
+    margin-left: 3px;
+}
+
+.swiper-button-next-custom::after {
+    transform: rotate(45deg);
+    margin-right: 3px;
+}

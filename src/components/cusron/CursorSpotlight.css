@@ -1,0 +1,45 @@
+/* --- START OF FILE CursorSpotlight.css --- */
+
+.spotlight-word {
+    display: inline-block;
+    transform-origin: bottom;
+    /* transition: all 0.05s cubic-bezier(0.175, 0.885, 0.32, 1.275); */
+}
+
+
+
+.spotlight-hovered-text-word {
+    background-color: var(--primary-color, #d8232a) !important;
+    color: var(--light-color, #ffffff) !important;
+
+    padding: 0.05em 0.2em;
+    margin: -0.05em -0.2em;
+    border-radius: 6px;
+
+    transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out;
+
+
+    z-index: 1056 !important;
+}
+
+.spotlight {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 60px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle,
+            rgba(243, 216, 43, 0.96) 0%,
+            rgba(149, 133, 33, 0.48) 25%,
+            rgba(253, 220, 0, 0) 60%);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .3s ease-out;
+}
+
+body:hover .spotlight {
+    opacity: 1;
+}

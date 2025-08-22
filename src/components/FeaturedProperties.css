@@ -1,0 +1,183 @@
+.pro-services-section {
+    padding: 10px 0;
+    background-color: transparent;
+    overflow: hidden;
+
+}
+
+.pro-service-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px 0;
+    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+}
+
+.pro-service-row:first-child {
+    border-top: 1px solid #e5e5e5;
+}
+
+/* Các cột */
+.pro-service-left, .pro-service-right {
+    flex: 1;
+}
+
+.pro-service-left {
+    display: flex;
+    gap: 40px;
+}
+
+.pro-service-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pro-service-image-wrapper {
+    width: 90%;
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+
+}
+
+.pro-service-image-wrapper img {
+
+    width: 130%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+}
+
+/**/
+.pro-service-number {
+    font-size: 1rem;
+    color: #888;
+}
+
+.pro-service-title-group h3 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.pro-service-title-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pro-service-title-group ul li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Đường kẻ animation */
+.line-anim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1px;
+    width: 100%;
+    background-color: #222;
+    transform-origin: left;
+}
+
+
+
+/* Áp dụng cho tablet */
+@media (max-width: 992px) {
+    .pro-service-row {
+        flex-direction: column;
+        gap: 30px;
+        padding: 40px 0;
+    }
+
+    .pro-service-left, .pro-service-right {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .pro-service-image-wrapper {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .pro-service-image-wrapper img {
+        width: 120%;
+        max-width: none;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 768px) {
+    .pro-services-section {
+        background-color: #ffffff;
+        padding: 30px 20px;
+    }
+
+    .pro-service-row {
+        flex-direction: column;
+        background-color: #f8f9fa;
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 30px;
+        border: none;
+        /* Bỏ border mặc định */
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        position: relative;
+        /* Giữ relative để định vị đường kẻ */
+        overflow: hidden;
+        /* Quan trọng: ẩn phần đường kẻ và ảnh tràn ra ngoài */
+    }
+
+    .pro-service-row:first-child {
+        border-top: none;
+    }
+
+    /* Điều chỉnh vị trí đường kẻ cho layout card */
+    .line-anim {
+        top: auto;
+        /* Reset top */
+        bottom: 0;
+        /* Đặt đường kẻ ở dưới cùng của card */
+        left: 0;
+        height: 2px;
+        /* Cho đường kẻ dày hơn một chút */
+        background-color: #fddc00;
+        /* Đổi màu cho nổi bật */
+    }
+
+    .pro-service-left {
+        flex-direction: row;
+        /* Giữ lại layout số bên trái, chữ bên phải */
+        gap: 20px;
+        align-items: flex-start;
+        order: 1;
+    }
+
+    .pro-service-right {
+        order: 2;
+    }
+
+    .pro-service-title-group h3 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    .pro-service-title-group ul {
+        margin-bottom: 25px;
+    }
+
+    .pro-service-title-group ul li {
+        font-size: 1rem;
+    }
+
+    .pro-service-image-wrapper {
+        margin-top: 0;
+        border-radius: 10px;
+    }
+}

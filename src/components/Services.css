@@ -1,0 +1,123 @@
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    font-family: 'Lato', sans-serif;
+}
+
+.service-card {
+    background: var(--light-color);
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.service-icon svg {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1.5rem;
+
+}
+
+/* .service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+} */
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--dark-color);
+}
+
+
+@media (max-width: 768px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    @keyframes slideInFromLeft {
+        from {
+            transform: translateX(-100%);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    @keyframes slideInFromRight {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    .service-card.mobile-animate-left,
+    .service-card.mobile-animate-right {
+        opacity: 0;
+    }
+
+    .services-section.is-visible .mobile-animate-left {
+        animation: slideInFromLeft 0.8s ease-out forwards;
+    }
+
+    .services-section.is-visible .mobile-animate-right {
+        animation: slideInFromRight 0.8s ease-out forwards;
+    }
+
+    .services-section.is-visible .service-card:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .services-section.is-visible .service-card:nth-child(3) {
+        animation-delay: 0.4s;
+    }
+}
+
+.services-section {
+    padding: 30px 0;
+}
+
+.section-title-content {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+
+}
+
+.service-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    .service-icon {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,159 @@
+.footer {
+    background-color: #252839;
+    color: #a9a9b3;
+    padding: 40px 0 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+
+}
+
+.footer a {
+    color: #a9a9b3;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ffffff;
+}
+
+/* --- Top Section: Subscribe Form --- */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #3a3d4c;
+    margin-bottom: 40px;
+}
+
+.footer-top h4 {
+    font-family: 'Playfair Display', serif;
+    color: #fddc00;
+    font-size: 24px;
+    font-weight: 700;
+    flex-basis: 30%;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 10px;
+    flex-grow: 1;
+    max-width: 600px;
+}
+
+.subscribe-form input,
+.subscribe-form button {
+    border: none;
+    padding: 15px 20px;
+    border-radius: 4px;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+}
+
+.subscribe-form input {
+    background-color: #3a3d4c;
+    color: #ffffff;
+    flex: 1;
+}
+
+.subscribe-form input::placeholder {
+    color: #a9a9b3;
+}
+
+.subscribe-form button {
+    background-color: #e0e0e0;
+    color: #252839;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: #ffffff;
+}
+
+/* --- Middle Section: Links Grid --- */
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-column h5 {
+    font-family: 'Playfair Display', serif;
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-sub-columns-container {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-sub-column h6 {
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    color: #7f818d;
+    margin-bottom: 15px;
+}
+
+.footer-secondary-section {
+    margin-top: 30px;
+}
+
+/* --- Bottom Section: Copyright & Socials --- */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    border-top: 1px solid #3a3d4c;
+    font-size: 13px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .footer-links {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .subscribe-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

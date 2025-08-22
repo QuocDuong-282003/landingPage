@@ -1,0 +1,247 @@
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form textarea:-webkit-autofill,
+.contact-form select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px #e9eaeb inset !important;
+
+    -webkit-text-fill-color: #000 !important;
+
+    transition: background-color 5000s ease-in-out 0s;
+
+}
+
+
+
+.input-error {
+    border-color: #e53935 !important;
+
+    box-shadow: 0 0 0 2px rgba(229, 57, 53, 0.2);
+}
+
+.error-message {
+    color: #e53935;
+
+    font-size: 0.875rem;
+    /* Cỡ chữ nhỏ hơn một chút */
+    margin-top: 5px;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.submit-button-from {
+
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: var(--secondary-color);
+    color: rgb(11, 10, 10);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+
+    position: relative;
+
+    overflow: hidden;
+
+    z-index: 1;
+
+
+    background-color: #fddc00;
+
+    color: #252839;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    outline: none;
+    border: 1px solid #999;
+    box-shadow: none;
+}
+
+.submit-button-from::before {
+    content: '';
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #252839;
+    transform: translateX(-100%);
+    transition: transform 0.4s ease-in-out;
+
+    z-index: -1;
+}
+
+.submit-button-from:hover::before {
+    transform: translateX(0);
+}
+
+.submit-button-from:hover {
+    color: #fddc00;
+}
+
+.contact-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #ffffff;
+    position: relative;
+    overflow-x: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    caret-color: rgb(113, 110, 110);
+}
+
+/* .contact-form option {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+    color: #000;
+}
+
+
+.contact-form option:last-child {
+    border-bottom: none;
+} */
+
+.contact-section .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #333333;
+    font-weight: 700;
+}
+
+
+.contact-form input {
+    background-color: #e9eaeb;
+    border: 1px solid #ccc;
+
+    color: #000;
+    caret-color: rgb(113, 110, 110);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.contact-form select {
+    background-color: #e9eaeb;
+    border: 1px solid #ccc;
+
+    color: #000;
+    caret-color: rgb(113, 110, 110);
+
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    background-color: #e9eaeb;
+    border: 1px solid #ccc;
+    caret-color: rgb(113, 110, 110);
+    color: #000;
+
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+.animation-track {
+    position: relative;
+    width: 100%;
+
+    height: 50px;
+
+    margin-bottom: 20px;
+    overflow: hidden;
+    background-color: #555;
+
+    background-image: repeating-linear-gradient(90deg, transparent, transparent 20px, #FFF 20px, #FFF 40px);
+    background-size: 40px 3px;
+    background-repeat: repeat-x;
+    background-position: center;
+    animation: move-road 1.5s linear infinite;
+
+
+    -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+/* 2. Style cho xe  */
+.animated-vehicle {
+    position: absolute;
+    width: 150px;
+    height: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: drive-across 12s linear infinite;
+}
+
+.animated-vehicle::after {
+    content: '';
+    position: absolute;
+
+    /*  khói phun ra từ ống xả */
+    bottom: 15px;
+    right: 15px;
+
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle, rgba(200, 200, 200, 0.6) 0%, rgba(200, 200, 200, 0) 70%);
+    border-radius: 50%;
+
+    animation: puff-of-smoke 1.5s ease-out infinite;
+}
+
+
+
+/* ============================================= */
+
+/* Keyframe cho xe  */
+@keyframes drive-across {
+    0% {
+        left: -150px;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+/* Keyframe cho làn đường  */
+@keyframes move-road {
+    0% {
+        background-position-x: 0;
+    }
+
+    100% {
+        background-position-x: -40px;
+    }
+}
+
+/* Keyframe cho khói */
+@keyframes puff-of-smoke {
+    0% {
+
+        transform: scale(0.1) translate(0, 0);
+        opacity: 0.9;
+    }
+
+    100% {
+
+        transform: scale(2) translate(-50px, -20px);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,324 @@
+/* --- START OF FILE RedefineEvent.css (Đã sửa lỗi màu cho card Hà Nội) --- */
+
+.redefine-section {
+    padding: 30px 0;
+    background-color: #f8f9fa;
+    font-family: 'Lato', sans-serif;
+}
+
+.redefine-row {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.redefine-left,
+.redefine-right {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Các hiệu ứng cuộn giữ nguyên */
+.redefine-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.redefine-right {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.redefine-row.is-visible .redefine-left,
+.redefine-row.is-visible .redefine-right {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Các style chung khác giữ nguyên */
+.redefine-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+.redefine-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color, #d8232a);
+    margin-bottom: 1rem;
+}
+
+.title-chill {
+    color: black;
+}
+
+.redefine-text, .redefine-list {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #444;
+}
+
+.redefine-list {
+    padding-left: 20px;
+    margin-top: 1.5rem;
+}
+
+.redefine-list li {
+    margin-bottom: 0.75rem;
+}
+
+
+.location-card {
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Nền card giữ nguyên */
+.card-hcm {
+    background: linear-gradient(45deg, #fbb034, #f5d020);
+}
+
+.card-hanoi {
+    background: #f0f2f5;
+}
+
+/* Tiêu đề card (Ho Chi Minh) màu đen */
+.location-card h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid;
+    color: #000000;
+}
+
+.card-hcm h3 {
+    border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+.card-hanoi h3 {
+    border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+
+/* Chi tiết địa điểm và icon */
+.location-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+
+.location-details span {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card-hcm .location-details {
+    color: #333;
+}
+
+.card-hanoi .location-details {
+    color: #555;
+}
+
+.location-details svg {
+    stroke: currentColor;
+    flex-shrink: 0;
+}
+
+/* Đồng hồ đếm ngược */
+.countdown-timer {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.countdown-timer>div {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* --- THAY ĐỔI QUAN TRỌNG Ở ĐÂY --- */
+
+/* Style chung cho số đếm (font, kích thước) */
+.countdown-timer span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    display: block;
+    line-height: 1;
+}
+
+.card-hcm .countdown-timer span {
+    color: var(--primary-color, #d8232a);
+}
+
+.card-hanoi .countdown-timer span {
+    color: #333;
+}
+
+
+.countdown-timer p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin: 0;
+    margin-top: 0.5rem;
+    color: #000000;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.redefine-btn {
+    background-color: var(--secondary-color, #fddc00);
+    color: var(--dark-color, #4a4a4a);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-top: 1.5rem;
+    text-decoration: none;
+
+
+}
+
+.redefine-btn:hover {
+    transform: scale(1.05);
+    background-color: #35384a;
+    color: var(--secondary-color, #fddc00);
+
+}
+
+.redefine-btn-outline {
+    background-color: transparent;
+    border: 1px solid;
+    padding: 10px 28px;
+    border-radius: 50px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 1.5rem;
+}
+
+.card-hcm .redefine-btn-outline {
+    color: #000;
+    border-color: #000;
+}
+
+.card-hanoi .redefine-btn-outline {
+    color: #333;
+    border-color: #333;
+}
+
+.redefine-btn-outline:hover {
+    background-color: #35384a;
+    color: var(--secondary-color, #fddc00);
+    border-color: #333;
+}
+
+
+.redefine-video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.redefine-video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.video-overlay:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    z-index: 1;
+}
+
+.play-button {
+    width: 90px;
+    height: 90px;
+    background-color: rgba(253, 220, 0, 0.85);
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.2s;
+}
+
+.video-overlay:hover .play-button {
+    transform: scale(1.1);
+}
+
+.play-button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 18px 0 18px 30px;
+    border-color: transparent transparent transparent white;
+}
+
+@media (max-width: 992px) {
+    .redefine-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .redefine-row.reverse-mobile {
+        flex-direction: column-reverse;
+    }
+
+    .redefine-title {
+        font-size: 2rem;
+    }
+
+    .redefine-video-wrapper {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+    }
+}
